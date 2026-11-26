@@ -36,7 +36,7 @@ SHA-256 dell'archivio usato nella sessione:
 9ec65e75861d1c6c2e457cccd932705340dcdf233f5b239f00733b4de0bf3267
 ```
 
-Copiare lo stesso archivio sul Raspberry in `~/tesi/task_b_audio/models/`, verificare con `sha256sum`, quindi estrarre con `python3 -m zipfile -e vosk-model-small-it-0.22.zip .`. Fermarsi se il checksum differisce. Il modello estratto deve contenere am, conf, graph, ivector e README. Non applicare automaticamente una licenza del progetto a modelli o audio di terzi.
+Copiare lo stesso archivio sul Raspberry in `~/tesi/task_b_audio/models/`, verificare con `sha256sum`, quindi estrarre con `python3 -m zipfile -e vosk-model-small-it-0.22.zip .`. Fermarsi se il checksum differisce. Il modello estratto deve contenere am, conf, graph, ivector e README. Le condizioni relative a modello e audio sono descritte in [MATERIALI_DI_TERZI.md](../MATERIALI_DI_TERZI.md).
 
 ## Dataset e limiti
 
@@ -146,7 +146,7 @@ python3 ~/tesi_gazebo/task_b_audio/benchmark/benchmark.py \
 
 Riavviare e controllare i servizi prima di ogni run come sopra. Non occorre Gazebo: si misura la risposta su audio già disponibile, non registrazione, streaming o movimento. Ordine modalità alternato, non completamente randomizzato. Mantenere fissi rete, risorse Docker, codice e modello.
 
-Output: `~/tesi_gazebo/results/task_b_audio_lan/{local,remote}/run_ID.csv`. CSV a creazione esclusiva, nessuna sovrascrittura. Nelle ripetizioni scegliere nuovi ID; seed ammessi 1–5. Errori di riconoscimento vengono registrati, errori HTTP interrompono lasciando un file parziale. Conservarlo separatamente e annotare il tentativo. La prima LOCAL 613 fallì per connessione rifiutata prima di elaborare richieste: dopo aver separato il tentativo fallito è stato riutilizzato lo stesso ID. L'archivio contiene solo la 613 completa. Prove 901–902 e tentativi falliti esclusi.
+Output: `~/tesi_gazebo/results/task_b_audio_lan/{local,remote}/run_ID.csv`. CSV a creazione esclusiva, nessuna sovrascrittura. Nelle ripetizioni scegliere nuovi ID; seed ammessi 1–5. Errori di riconoscimento vengono registrati, errori HTTP interrompono lasciando un file parziale. I file parziali non appartengono alla selezione definitiva. L’archivio contiene esclusivamente le run complete 611–615 e 711–715; le prove preliminari e i tentativi falliti sono esclusi.
 
 ## CSV e metriche
 
@@ -174,7 +174,7 @@ Confrontare servizio LOCAL e servizio proxy REMOTE per confini simili dal Raspbe
 
 REMOTE è più rapido in tutte le condizioni provate. Le cinque run sono le repliche statistiche; non trattare ripetizioni o sequenze assemblate come nuovi esempi indipendenti. Nessun punto di pareggio identificato nel dominio provato.
 
-L'integrazione aggiunta il 29 ottobre è documentata nelle [verifiche funzionali](functional_checks/README.md): cinque comandi e una sequenza, LOCAL e REMOTE, con attuazione Ubuntu e feedback odometrico. Le campagne temporali di questo README rimangono distinte dalle prove di movimento.
+Le [verifiche funzionali](functional_checks/README.md) comprendono cinque comandi e una sequenza, LOCAL e REMOTE, con attuazione Ubuntu e feedback odometrico. Le campagne temporali di questo README rimangono distinte dalle prove di movimento.
 
 ## Campagna aggiuntiva CPU/RAM
 

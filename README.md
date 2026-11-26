@@ -65,7 +65,7 @@ Queste verifiche sono distinte dai benchmark temporali e dalle misure CPU/RAM. P
 - [Risorse C](task_c/resources/README.md)
 - [Analisi riproducibile delle risorse](analysis/README.md)
 
-Le campagne temporali e risorse sono distinte: non fondere i frame dinamici A con il JPEG fisso, né i protocolli diversi B/C. Le risorse riguardano solo il container Raspberry LOCAL o proxy REMOTE, non consumi energetici o totali del sistema. Il controller memoria è stato abilitato tra le campagne. Non sono inclusi chiavi SSH, modelli Vosk scaricati o dati di altri esperimenti.
+Le campagne temporali e risorse sono distinte: non fondere i frame dinamici A con il JPEG fisso, né i protocolli diversi B/C. Le risorse riguardano solo il container Raspberry LOCAL o proxy REMOTE, non consumi energetici o totali del sistema. Il controller memoria è stato abilitato tra le campagne. I modelli Vosk vengono scaricati separatamente; i dati appartengono esclusivamente alle campagne documentate.
 
 ## Autore, licenza e citazione
 

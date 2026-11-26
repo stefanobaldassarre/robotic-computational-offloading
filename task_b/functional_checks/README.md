@@ -2,7 +2,7 @@
 
 Script e JSON originali recuperati da Ubuntu; nessuna modifica ai programmi eseguiti. Sono prove funzionali separate dalle campagne statistiche: una prova per condizione, non nuove repliche dei benchmark.
 
-I programmi girano su Ubuntu, Gazebo Sim 8.15.0, binding gz.transport13 e gz.msgs10; richiedono requests. Lanciare da SSH aperta dal Mac. Il controllore dei movimenti gira su Ubuntu, mentre Raspberry esegue LOCAL o proxy e Mac esegue REMOTE. Non descrivere quindi l'attuazione come eseguita dal Raspberry.
+I programmi girano su Ubuntu, Gazebo Sim 8.15.0, binding gz.transport13 e gz.msgs10; richiedono requests. Lanciare da SSH aperta dal Mac. Il controllore dei movimenti gira su Ubuntu, mentre Raspberry esegue LOCAL o proxy e Mac esegue REMOTE.
 
 Prima di ogni prova riavviare il mondo; attendere servizi HTTP pronti. Topic /cmd_vel e /model/robot/odometry. Non eseguire contemporaneamente altri publisher di velocità. Copiare gli script in ~/tesi_gazebo/movement_checks; gli output JSON vengono creati accanto agli script, con nome temporale esclusivo. Arresto finale nei blocchi finally; un arresto forzato del processo o perdita della connessione non garantisce l'esecuzione di finally.
 

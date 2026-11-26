@@ -6,7 +6,7 @@ Monitor comune identico nelle tre campagne. Raspberry: cgroup v2, systemd, quatt
 
 ## Installazione e autenticazione
 
-Copiare agent.py in ~/tesi/resource_monitor/agent.py sul Raspberry. I client girano su Ubuntu, richiedono requests e avviano l'agente tramite SSH verso raspberry@192.168.50.20. Usano la chiave privata Ubuntu ~/.ssh/tesi_monitor_ed25519 (non inclusa, non caricarla su GitHub).
+Copiare agent.py in ~/tesi/resource_monitor/agent.py sul Raspberry. I client girano su Ubuntu, richiedono requests e avviano l'agente tramite SSH verso raspberry@192.168.50.20. L’autenticazione utilizza la chiave SSH configurata su Ubuntu nel percorso `~/.ssh/tesi_monitor_ed25519`.
 
 Da Ubuntu, se la chiave dedicata non esiste:
 
@@ -17,7 +17,7 @@ ssh-keygen -t ed25519 -f ~/.ssh/tesi_monitor_ed25519 -N '' -C tesi-resource-moni
 ssh-copy-id -i ~/.ssh/tesi_monitor_ed25519.pub raspberry@192.168.50.20
 ```
 
-Non sovrascrivere una chiave già presente. Verificare:
+Verifica dell’accesso automatico:
 
 ```bash
 ssh -i ~/.ssh/tesi_monitor_ed25519 -o IdentitiesOnly=yes -o BatchMode=yes raspberry@192.168.50.20 'echo OK'

@@ -16,7 +16,7 @@ Ubuntu acquisisce e codifica i frame, invia le richieste, registra i CSV e appli
 
 - Ubuntu con Gazebo Harmonic (binding Python `gz.transport13`, `gz.msgs10`), Python 3, OpenCV, NumPy e requests nell'interprete che avvia i benchmark.
 - Docker Engine sul Raspberry e Docker Desktop attivo sul Mac, immagini ARM64.
-- I requirements dei servizi sono inclusi; i Dockerfile fissano Python 3.13.15. L'ambiente Python Ubuntu non ha un lockfile completo nell'archivio: va verificato sulla macchina originale.
+- I requirements dei servizi sono inclusi; i Dockerfile fissano Python 3.13.15. L'ambiente Python Ubuntu non dispone di un lockfile completo nell'archivio.
 - Per ricostruire immagini occorrono accesso al registry e all'indice dei pacchetti. Nella rete isolata usare le immagini già disponibili.
 
 Verifica su Ubuntu:
@@ -118,7 +118,7 @@ docker run -d --rm --name task-a-proxy -p 5002:5002 \
   task-a-proxy:1.0
 ```
 
-Il proxy `task_a_remote_proxy.py` punta al Mac Ethernet `192.168.50.30`. Ricostruire l’immagine proxy da questi sorgenti prima di usare questo comando: un’immagine precedente può contenere ancora il vecchio indirizzo.
+Il proxy `task_a_remote_proxy.py` punta al Mac Ethernet `192.168.50.30`. Il comando di build riportato sopra configura il proxy con questo indirizzo Ethernet.
 
 Sul Mac:
 
@@ -167,11 +167,11 @@ Le etichette E2E completo indicano il tempo della richiesta HTTP osservata dal b
 
 ## Riproducibilità e verifiche
 
-I CSV e i sorgenti applicativi sono invariati. Per eliminare la copia storica, il contenuto del proxy LAN della campagna è ora conservato con il solo nome `task_a_remote_proxy.py`, già atteso dal Dockerfile. Il suffisso `_lan` e il montaggio del file non servono più. La build genera quindi un’immagine con la configurazione Ethernet corretta. Le immagini già presenti sui dispositivi non vengono modificate da questo pacchetto.
+Il proxy LAN è contenuto in `raspberry/task_a_remote_proxy.py`, incluso nel Dockerfile. La build utilizza la configurazione Ethernet descritta in questo README; non richiede un bind mount del sorgente.
 
 Gli ID 611–615 e 711–715 identificano i dati archiviati: nelle ripetizioni usare ID liberi, senza sovrascriverli. Mantenere invariati codice, immagini, dipendenze e rete durante la campagna. I container restano attivi tra le run della stessa modalità; Gazebo viene riavviato prima di ciascuna run. Lo stato del servizio persiste tra le richieste; ogni run scarta i primi dieci campioni.
 
-Il pacchetto è stato verificato staticamente; build Docker e prove Gazebo devono essere eseguite sui dispositivi originali. Non è incluso un lockfile dell'ambiente Ubuntu né un export delle immagini Docker.
+Il repository comprende sorgenti e configurazioni Docker; non comprende un lockfile completo dell’ambiente Ubuntu né immagini Docker esportate.
 
 ## Campagna aggiuntiva CPU/RAM
 

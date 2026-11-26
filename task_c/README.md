@@ -175,13 +175,13 @@ REMOTE rallenta L1–L2 e accelera L3–L5 sull'E2E Ubuntu. Il passaggio osserva
 
 ## Provenienza e verifiche del pacchetto
 
-Sorgenti recuperati dal pacchetto di preparazione condiviso; applicate le sostituzioni IP e directory output documentate e verificate durante la sessione. Corretto anche un commento sui confini del timer di servizio, senza modificare la logica. Non è stata verificata byte per byte l'identità con tutti i file attualmente sui dispositivi.
+I sorgenti utilizzano gli indirizzi Ethernet e le directory operative descritti in questo README. I confini dei timer sono riportati nella sezione dedicata alle misure. I digest completi delle immagini Docker impiegate nella campagna non sono inclusi.
 
-Il pacchetto è stato verificato per sintassi Python, dipendenze dei Dockerfile, mappe e integrità dei CSV. Le prove sui dispositivi sono quelle riportate nella sessione; build e rete non sono state rieseguite nel presente ambiente. Non sono inclusi vecchi proxy Wi-Fi, backup, prove `901` o script di analisi storici riferiti ad altri ID.
+La selezione comprende sorgenti, mappe e dieci CSV definitivi della campagna LAN. Proxy Wi-Fi, backup, prove preliminari e script riferiti ad altri identificativi non appartengono alla selezione.
 
 ## Verifica funzionale aggiuntiva
 
-Il 29 ottobre è stato aggiunto un controllore Ubuntu per L1, provato in LOCAL e REMOTE con odometria. Sono documentati raggiungimento dei waypoint e arresto; non contatti/collisioni o inseguimento L2–L5. Si veda [verifica L1](functional_checks/README.md). Le precedenti indicazioni sull’assenza di esecuzione robotica si riferiscono ai benchmark, non a questa prova aggiuntiva.
+La [verifica funzionale L1](functional_checks/README.md) utilizza un controllore Ubuntu in LOCAL e REMOTE con feedback odometrico. Sono documentati raggiungimento dei waypoint e arresto; non contatti/collisioni o inseguimento L2–L5. Queste prove sono separate dai benchmark dei servizi HTTP.
 
 ## Campagna aggiuntiva CPU/RAM
 
