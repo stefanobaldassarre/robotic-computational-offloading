@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="374" width="32" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="72" y="369" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,738) scale(1,-1)">ARCHITETTURA SPERIMENTALE</text>
+			<text x="25" y="324" style="font-family: Helvetica-Bold; font-size: 29px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,648) scale(1,-1)">Tre nodi, due modalità di esecuzione</text>
+			<rect x="25" y="100" width="290" height="155" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="26" y="248" width="288" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="43" y="216" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,432) scale(1,-1)">Ubuntu</text>
+			<text x="43" y="181" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,362) scale(1,-1)">Client di prova</text>
+			<text x="43" y="154" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,308) scale(1,-1)">Gazebo e controllo robot</text>
+			<rect x="455" y="100" width="290" height="155" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="456" y="248" width="288" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="473" y="216" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,432) scale(1,-1)">Raspberry Pi 3 B+</text>
+			<text x="473" y="181" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,362) scale(1,-1)">LOCAL: esegue il task</text>
+			<text x="473" y="154" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,308) scale(1,-1)">REMOTE: inoltra al Mac</text>
+			<rect x="885" y="100" width="290" height="155" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="886" y="248" width="288" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="903" y="216" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,432) scale(1,-1)">MacBook Air M3</text>
+			<text x="903" y="181" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,362) scale(1,-1)">Esegue il task</text>
+			<text x="903" y="154" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,308) scale(1,-1)">nella modalità REMOTE</text>
+			<polyline points="315 210, 455 210" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="455 210, 445 214.5, 445 205.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="362.76" y="225" style="font-family: Helvetica; font-size: 20px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,450) scale(1,-1)">Input</text>
+			<polyline points="455 138, 315 138" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="315 138, 325 133.5, 325 142.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="346.1" y="153" style="font-family: Helvetica; font-size: 20px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,306) scale(1,-1)">Risultato</text>
+			<polyline points="745 210, 885 210" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="885 210, 875 214.5, 875 205.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="792.76" y="225" style="font-family: Helvetica; font-size: 20px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,450) scale(1,-1)">Input</text>
+			<polyline points="885 138, 745 138" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="745 138, 755 133.5, 755 142.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="776.1" y="153" style="font-family: Helvetica; font-size: 20px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,306) scale(1,-1)">Risultato</text>
+			<text x="25" y="38" style="font-family: Helvetica; font-size: 21px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,76) scale(1,-1)">Il collegamento Raspberry–Mac è utilizzato soltanto in REMOTE.</text>
+		</g>
+	</g>
+</svg>

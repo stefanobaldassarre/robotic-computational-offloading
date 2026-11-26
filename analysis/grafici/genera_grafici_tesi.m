@@ -30,20 +30,11 @@ C = [0.0902 0.4078 0.6471; 0.8078 0.3490 0.1176];
 fontName = 'Arial';
 figNames = strings(9,1);
 
-%% G1 - A: processing ed E2E
-[f,t] = makeFigure(1,2,14.5,7.3);
+%% G1 - pannelli aggiornati, inclusa scomposizione E2E.
+genera_figura_task_a(outDir);
+figNames(1) = "g3_01_A_tempi";
 metrics = ["processing_ms", "e2e_ms"];
 titles = ["Processing", "E2E Ubuntu"];
-for k = 1:2
-    ax = nexttile(t);
-    v = cell(1,2);
-    for m = 1:2
-        v{m} = timeValues(T, "a", metrics(k), modes(m), "all");
-    end
-    barComparison(ax,v,C,'Tempo (ms)',titles(k),fontName);
-end
-figNames(1) = "g3_01_A_tempi";
-exportFigure(f,outDir,figNames(1));
 
 %% G2/G3 - B: comandi; C: livelli. Categorie equidistanti, nessun fit.
 for taskIndex = 1:2

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="570" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 570" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="570"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-570)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1100" height="570" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="30" y="538" width="35" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="80" y="532" style="font-family: Helvetica-Bold; font-size: 15px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,1064) scale(1,-1)">FUNZIONI LOCALI E CALCOLO ESTERNO</text>
+			<text x="30" y="485" style="font-family: Helvetica-Bold; font-size: 33px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,970) scale(1,-1)">Distribuzione delle funzioni</text>
+			<rect x="30" y="130" width="650" height="310" rx="18" ry="18" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="755" y="130" width="315" height="310" rx="18" ry="18" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(93%,96%,97%); fill-rule: evenodd;"/>
+			<text x="55" y="405" style="font-family: Helvetica-Bold; font-size: 27px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,810) scale(1,-1)">Nodo embedded</text>
+			<text x="780" y="405" style="font-family: Helvetica-Bold; font-size: 27px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,810) scale(1,-1)">Risorsa esterna</text>
+			<rect x="50" y="255" width="120" height="68" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="67.818" y="282.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,564) scale(1,-1)">Sensori</text>
+			<rect x="210" y="255" width="150" height="68" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="214.06799999999998" y="282.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,564) scale(1,-1)">Acquisizione</text>
+			<rect x="400" y="255" width="120" height="68" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="408.894" y="282.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,564) scale(1,-1)">Controllo</text>
+			<rect x="550" y="255" width="110" height="68" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="557.091" y="282.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,564) scale(1,-1)">Attuatori</text>
+			<polyline points="170 289, 210 289" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="210 289, 200 293.5, 200 284.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<polyline points="360 289, 400 289" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="400 289, 390 293.5, 390 284.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<polyline points="520 289, 550 289" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<polygon points="550 289, 540 293.5, 540 284.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<rect x="785" y="255" width="255" height="68" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="840.924" y="293.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,586) scale(1,-1)">Elaborazione</text>
+			<text x="855.971" y="266.0" style="font-family: Helvetica; font-size: 18px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,532) scale(1,-1)">Task delegato</text>
+			<polyline points="285 323, 285 366, 912 366, 912 323" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="912 323, 916.5 333, 907.5 333" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="546.229" y="379" style="font-family: Helvetica; font-size: 21px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,758) scale(1,-1)">Dati del task</text>
+			<polyline points="912 255, 912 187, 460 187, 460 255" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="460 255, 455.5 245, 464.5 245" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="644.155" y="200" style="font-family: Helvetica; font-size: 21px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,400) scale(1,-1)">Risultato</text>
+			<text x="55" y="151" style="font-family: Helvetica; font-size: 20px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,302) scale(1,-1)">Acquisizione e funzioni locali</text>
+			<text x="780" y="151" style="font-family: Helvetica; font-size: 20px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,302) scale(1,-1)">Calcolo su un nodo esterno</text>
+			<text x="30" y="65" style="font-family: Helvetica; font-size: 23px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,130) scale(1,-1)">La comunicazione affianca il flusso locale tra sensori e attuatori.</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="450" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 450" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="450"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-450)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="450" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="424" width="32" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="72" y="419" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,838) scale(1,-1)">TASK E POSIZIONE DEL CALCOLO</text>
+			<text x="25" y="374" style="font-family: Helvetica-Bold; font-size: 29px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,748) scale(1,-1)">Stessi input e algoritmi, diversa esecuzione</text>
+			<text x="25" y="325" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,650) scale(1,-1)">TASK / INPUT</text>
+			<text x="350" y="325" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,650) scale(1,-1)">LOCAL · Raspberry</text>
+			<text x="760" y="325" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,650) scale(1,-1)">REMOTE · Raspberry → Mac</text>
+			<rect x="25" y="233" width="1150" height="78" rx="10" ry="10" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="42" y="279" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,558) scale(1,-1)">A · Immagine JPEG</text>
+			<text x="42" y="251" style="font-family: Helvetica; font-size: 18px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,502) scale(1,-1)">Azione e quota di rosso</text>
+			<rect x="350" y="246" width="310" height="52" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="373.371" y="265.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,530) scale(1,-1)">OpenCV: quota di rosso</text>
+			<rect x="760" y="246" width="385" height="52" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="820.871" y="265.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,530) scale(1,-1)">OpenCV: quota di rosso</text>
+			<rect x="25" y="142" width="1150" height="78" rx="10" ry="10" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="42" y="188" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,376) scale(1,-1)">B · Audio WAV</text>
+			<text x="42" y="160" style="font-family: Helvetica; font-size: 18px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,320) scale(1,-1)">Lista ordinata di comandi</text>
+			<rect x="350" y="155" width="310" height="52" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="384.85949999999997" y="174.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">Vosk: riconoscimento</text>
+			<rect x="760" y="155" width="385" height="52" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="832.3595" y="174.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">Vosk: riconoscimento</text>
+			<rect x="25" y="51" width="1150" height="78" rx="10" ry="10" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<text x="42" y="97" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,194) scale(1,-1)">C · Mappa JSON</text>
+			<text x="42" y="69" style="font-family: Helvetica; font-size: 18px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,138) scale(1,-1)">Percorso e nodi espansi</text>
+			<rect x="350" y="64" width="310" height="52" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="409.1475" y="83.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,166) scale(1,-1)">A*: pianificazione</text>
+			<rect x="760" y="64" width="385" height="52" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="856.6475" y="83.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,166) scale(1,-1)">A*: pianificazione</text>
+			<text x="25" y="20" style="font-family: Helvetica; font-size: 20px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,40) scale(1,-1)">In REMOTE il Raspberry fa da proxy; per C comprime il JSON con gzip sul collegamento al Mac.</text>
+		</g>
+	</g>
+</svg>

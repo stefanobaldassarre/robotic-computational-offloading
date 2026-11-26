@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="374" width="32" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="72" y="369" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,738) scale(1,-1)">PROTOCOLLO OPERATIVO</text>
+			<text x="25" y="324" style="font-family: Helvetica-Bold; font-size: 29px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,648) scale(1,-1)">Preparazione, misure e consolidamento</text>
+			<rect x="25" y="124" width="250" height="151" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="26" y="268" width="248" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="43" y="236" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,472) scale(1,-1)">Preparazione</text>
+			<text x="43" y="201" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,402) scale(1,-1)">Input e modalità</text>
+			<text x="43" y="174" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">Servizi pronti</text>
+			<polyline points="275 198, 325 198" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="325 198, 315 202.5, 315 193.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<rect x="325" y="124" width="250" height="151" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="326" y="268" width="248" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="343" y="236" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,472) scale(1,-1)">Warm-up</text>
+			<text x="343" y="201" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,402) scale(1,-1)">Richieste preliminari</text>
+			<text x="343" y="174" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">escluse dalle misure</text>
+			<polyline points="575 198, 625 198" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="625 198, 615 202.5, 615 193.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<rect x="625" y="124" width="250" height="151" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="626" y="268" width="248" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="643" y="236" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,472) scale(1,-1)">Acquisizione</text>
+			<text x="643" y="201" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,402) scale(1,-1)">Richieste misurate</text>
+			<text x="643" y="174" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">e verifica degli esiti</text>
+			<polyline points="875 198, 925 198" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="925 198, 915 202.5, 915 193.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<rect x="925" y="124" width="250" height="151" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="926" y="268" width="248" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="943" y="236" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,472) scale(1,-1)">Consolidamento</text>
+			<text x="943" y="201" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,402) scale(1,-1)">CSV e JSON</text>
+			<text x="943" y="174" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,348) scale(1,-1)">associati alla prova</text>
+			<rect x="25" y="37" width="1150" height="62" rx="10" ry="10" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(93%,96%,97%); fill-rule: evenodd;"/>
+			<text x="45" y="74" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,148) scale(1,-1)">Campagne distinte</text>
+			<text x="45" y="49" style="font-family: Helvetica; font-size: 20px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,98) scale(1,-1)">Tempi HTTP  •  CPU e memoria del Raspberry (riposo / attività)  •  Verifiche di movimento in Gazebo</text>
+		</g>
+	</g>
+</svg>

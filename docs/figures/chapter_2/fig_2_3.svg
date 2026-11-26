@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="450" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 450" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="450"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-450)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="450" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="424" width="32" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="72" y="419" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,838) scale(1,-1)">COMUNICAZIONE REQUEST–RESPONSE</text>
+			<text x="25" y="374" style="font-family: Helvetica-Bold; font-size: 29px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,748) scale(1,-1)">Dalla richiesta al risultato remoto</text>
+			<rect x="28" y="299" width="284" height="56" rx="10" ry="10" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="90.1325" y="320.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,640) scale(1,-1)">Ubuntu · client</text>
+			<path d="M 170,98 L 170,299 Z" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="458" y="299" width="284" height="56" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="502.2155" y="320.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,640) scale(1,-1)">Raspberry · proxy</text>
+			<path d="M 600,98 L 600,299 Z" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="888" y="299" width="284" height="56" rx="10" ry="10" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="955.2155" y="320.0" style="font-family: Helvetica-Bold; font-size: 23px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,640) scale(1,-1)">Mac · servizio</text>
+			<path d="M 1030,98 L 1030,299 Z" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 2;"/>
+			<polyline points="170 263, 600 263" style="stroke: rgb(14%,42%,55%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="600 263, 590 267.5, 590 258.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="289.164" y="277" style="font-family: Helvetica; font-size: 19px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,554) scale(1,-1)">POST /process + input</text>
+			<polyline points="600 218, 1030 218" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="1030 218, 1020 222.5, 1020 213.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="737.3755" y="232" style="font-family: Helvetica; font-size: 19px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,464) scale(1,-1)">Inoltro del payload</text>
+			<rect x="1016" y="158" width="28" height="60" rx="4" ry="4" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(86%,93%,91%); fill-rule: evenodd;"/>
+			<text x="953.827" y="182" style="font-family: Helvetica; font-size: 19px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,364) scale(1,-1)">Task</text>
+			<polyline points="1030 144, 600 144" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="600 144, 610 139.5, 610 148.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="750.0675" y="158" style="font-family: Helvetica; font-size: 19px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,316) scale(1,-1)">Risultato JSON</text>
+			<polyline points="600 104, 170 104" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="170 104, 180 99.5, 180 108.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="320.0675" y="118" style="font-family: Helvetica; font-size: 19px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,236) scale(1,-1)">Risposta JSON</text>
+			<text x="25" y="55" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,110) scale(1,-1)">E2E: intervallo osservato su Ubuntu durante la chiamata HTTP.</text>
+			<text x="25" y="24" style="font-family: Helvetica; font-size: 20px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,48) scale(1,-1)">Offload: intervallo di delega osservato sul Raspberry; elaborazione: algoritmo sul Mac.</text>
+		</g>
+	</g>
+</svg>

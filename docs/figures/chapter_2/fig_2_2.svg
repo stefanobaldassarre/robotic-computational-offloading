@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="400" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 400" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="400"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-400)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1200" height="400" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="25" y="374" width="32" height="4" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="72" y="369" style="font-family: Helvetica-Bold; font-size: 14px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,738) scale(1,-1)">COMPONENTI APPLICATIVE</text>
+			<text x="25" y="324" style="font-family: Helvetica-Bold; font-size: 29px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,648) scale(1,-1)">Distribuzione dei servizi Docker</text>
+			<rect x="25" y="80" width="485" height="190" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="26" y="263" width="483" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(14%,42%,55%); fill-rule: evenodd;"/>
+			<text x="43" y="231" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(14%,42%,55%); stroke:none;" transform="translate(0,462) scale(1,-1)">Raspberry Pi</text>
+			<text x="43" y="196" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,392) scale(1,-1)">LOCAL: container di elaborazione</text>
+			<text x="43" y="169" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,338) scale(1,-1)">REMOTE: container proxy</text>
+			<rect x="690" y="80" width="485" height="190" rx="14" ry="14" style="stroke: rgb(83%,87%,89%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(95%,96%,97%); fill-rule: evenodd;"/>
+			<rect x="691" y="263" width="483" height="5" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 1.5; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="708" y="231" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,462) scale(1,-1)">MacBook Air M3</text>
+			<text x="708" y="196" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,392) scale(1,-1)">REMOTE: container di elaborazione</text>
+			<text x="708" y="169" style="font-family: Helvetica; font-size: 21px;fill: rgb(9%,20%,29%); stroke:none;" transform="translate(0,338) scale(1,-1)">Docker Desktop su macOS</text>
+			<text x="45" y="103" style="font-family: Helvetica; font-size: 19px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,206) scale(1,-1)">Un servizio e un proxy per ciascun task.</text>
+			<text x="710" y="103" style="font-family: Helvetica; font-size: 19px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,206) scale(1,-1)">Container Linux nella VM di Docker Desktop.</text>
+			<polyline points="510 194, 690 194" style="stroke: rgb(8%,51%,45%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="690 194, 680 198.5, 680 189.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(8%,51%,45%); fill-rule: evenodd;"/>
+			<text x="548.795" y="210" style="font-family: Helvetica; font-size: 19px;fill: rgb(8%,51%,45%); stroke:none;" transform="translate(0,420) scale(1,-1)">HTTP / LAN</text>
+			<polyline points="690 143, 510 143" style="stroke: rgb(73%,39%,16%); stroke-linecap: butt; stroke-width: 2.5; fill: None; fill-rule: evenodd;"/>
+			<polygon points="510 143, 520 138.5, 520 147.5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(73%,39%,16%); fill-rule: evenodd;"/>
+			<text x="574.6635" y="157" style="font-family: Helvetica; font-size: 19px;fill: rgb(73%,39%,16%); stroke:none;" transform="translate(0,314) scale(1,-1)">JSON</text>
+			<text x="25" y="30" style="font-family: Helvetica; font-size: 21px;fill: rgb(32%,39%,46%); stroke:none;" transform="translate(0,60) scale(1,-1)">Modello Vosk montato in sola lettura nei container di riconoscimento.</text>
+		</g>
+	</g>
+</svg>

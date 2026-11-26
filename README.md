@@ -30,9 +30,17 @@ Le campagne misurano i servizi e le richieste HTTP su LAN. B dispone di verifich
 
 I CSV originali sono conservati, inclusi i warm-up marcati di B, da escludere durante l'analisi. ID uguali in task diversi appartengono a directory distinte. SHA256SUMS elenca i checksum dei file del pacchetto escluso l'elenco stesso.
 
-## Grafici della tesi
+## Figure, dati e risultati
 
-Il capitolo dei risultati usa nove figure riproducibili in MATLAB Online. La [guida ai grafici](analysis/grafici/README.md) spiega come ricostruire i dati derivati, eseguire il generatore ed esportare i PDF.
+Le [figure della tesi](docs/figures/README.md) includono schemi architetturali e tutti i nove grafici dei risultati, con anteprime PNG e PDF vettoriali. La figura 3.1 distingue elaborazione, E2E e residuo E2E.
+
+![Task A: elaborazione, E2E e scomposizione](docs/figures/chapter_3/g3_01_A_tempi.png)
+
+- [Indice dei dati e delle campagne](docs/DATI_E_RISULTATI.md)
+- [Medie, dispersione e analisi delle cinque run](analysis/run_variability/README.md)
+- [Generazione dei grafici con MATLAB Online](analysis/grafici/README.md)
+
+Sono presenti tutte le run definitive analizzate: 30 CSV temporali con 6.450 misure e 70 blocchi risorse con 8.150 richieste. Gli esperimenti non vengono duplicati nelle cartelle delle figure o delle analisi derivate.
 
 ## Verifiche funzionali
 
@@ -69,4 +77,4 @@ Se utilizzi il progetto in un lavoro accademico, è gradita la citazione:
 
 > Baldassarre, Stefano (2026). *Separazione computazionale in sistemi robotici a risorse limitate: analisi sperimentale delle prestazioni locale-remoto*. Codice e materiali sperimentali della tesi.
 
-I metadati sono disponibili in [CITATION.cff](CITATION.cff). La citazione accademica è richiesta come riconoscimento, non come condizione aggiuntiva alla MIT. Dopo la pubblicazione aggiungere URL e versione effettivamente utilizzata alla citazione.
+I metadati sono disponibili in [CITATION.cff](CITATION.cff). La citazione accademica è richiesta come riconoscimento, non come condizione aggiuntiva alla MIT. Indicare URL della repository e versione effettivamente utilizzata alla citazione.
